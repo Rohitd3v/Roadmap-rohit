@@ -1066,12 +1066,16 @@ Host:  GitHub with CI/CD pipeline, README with architecture diagram
 - Python Syntax Review: ✅
 - Intermediate Python (List comp, Lambda, Map, Zip): ✅
 - CSV Reader Script: ✅
-- Neetcode Arrays & Hashing (5/9 done): ✅
+- Neetcode Arrays & Hashing (9/9 done): ✅ COMPLETE
   - Contains Duplicate
   - Valid Anagram
   - Two Sum
   - Group Anagrams
   - Top K Frequent Elements
+  - Encode and Decode Strings
+  - Product of Array Except Self
+  - Valid Sudoku
+  - Longest Consecutive Sequence
 - NumPy Basics (Vector/Matrix ops, Dot, Matmul): ✅
 - Git repo initialized and work tracked: ✅
 
