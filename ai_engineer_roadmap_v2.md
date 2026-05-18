@@ -163,9 +163,15 @@ Phase 4  Month 14–18  AI Engineering + Job Hunt (synced WILP Sem 6)
 | Sem 2 | DSA, Prob & Stats, DB Systems, Computer Org | Phase 1–2 | WILP DSA theory → You grind Neetcode problems |
 | Sem 3 | Optimization for ML, OS, Foundations of AI, Data/Feature Eng | Phase 2 | WILP Optimization → You implement gradient descent |
 | Sem 4 | Deep Learning Intro, ML Fundamentals, Software Eng | Phase 2–3 | WILP theory → You build in PyTorch |
-| Sem 5 | RL, NLP Intro, Electives | Phase 3 | WILP NLP → You build HuggingFace projects |
-| Sem 6 | Attention Based Architectures, Electives | Phase 3–4 | WILP Transformers → You implement from scratch |
-| Sem 7 | Project Work | Phase 4 | Use your Capstone projects as WILP dissertation |
+| Sem 5 | RL, NLP Intro, **Elective 1: Information Retrieval** | Phase 3 | WILP NLP → You build HuggingFace projects |
+| Sem 6 | Attention Based Architectures, **Elective 2: MLOps**, **Elective 3: AI System Arch** | Phase 3–4 | WILP Transformers → You implement from scratch |
+| Sem 7 | Project Work (**Elective 4: App Dev for ML**) | Phase 4 | Use your Capstone projects as WILP dissertation |
+
+> 💡 **Chosen Electives:**
+> 1. **MLOps** (Infrastructure & Production)
+> 2. **AI System Architecture** (Design at scale)
+> 3. **Application Development for ML** (MERN + AI integration)
+> 4. **Information Retrieval** (RAG & Search optimization)
 
 > 💡 **Your WILP final project (Sem 7) should be your AI Engineer capstone. Plan it from Month 12 onward. Kill two birds.**
 
